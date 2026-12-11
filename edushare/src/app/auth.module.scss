@@ -1,0 +1,19 @@
+.wrap {
+  display: flex;
+  justify-content: center;
+  padding-top: 24px;
+}
+
+.card {
+  width: 100%;
+  max-width: 520px;
+  padding: 32px;
+}
+
+.demo {
+  margin-top: 24px;
+  padding: 12px;
+  border-radius: 10px;
+  background: #f4f6fa;
+  font-size: 13px;
+}

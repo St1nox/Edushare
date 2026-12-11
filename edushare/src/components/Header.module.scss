@@ -1,0 +1,31 @@
+.toolbar {
+  gap: 12px;
+  max-width: 1232px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 800;
+  font-size: 20px;
+  text-decoration: none;
+  margin-right: 16px;
+}
+
+.nav {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.active {
+  background: rgba(255, 255, 255, 0.16) !important;
+}
+
+.role {
+  background: rgba(255, 255, 255, 0.18) !important;
+  color: #fff !important;
+}
